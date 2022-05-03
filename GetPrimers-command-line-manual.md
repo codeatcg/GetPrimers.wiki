@@ -14,34 +14,46 @@ sh install.sh
 # Workflow of GetPrimers
 For short primer strategy GetPrimer used WindowMasker to mask repeat regions in the genome and then extracted gene sequence based on GFF file. Primer3 was used to get raw primers. After preliminary quality control the primers were mapped to the genome by blastn. Based on the alignment information the product sizes were predicted. Subsequently the primers were filtered further. Then all combinations of upstream and downstream primers were evaluated and graded. Finally, the pointed number of gene targeting primer sets were outputted.
 
-For long primer strategy GetPrimer also used WindowMasker to mask repeat regions in the genome and then extracted gene sequence based on GFF file. The default primer size was 65 bp with a 45 bp homology to yeast genome and 20 bp homology to plasmid. The primer size can be pointed by customers by modifying the config file. Then the primer section that was homologous to yeast genome was aligned to the source genome by blastn and the hit counts were saved.
+For long primer strategy GetPrimer also used WindowMasker to mask repeat regions in the genome and then extracted gene sequence based on GFF file. The default primer size was 65 bp with a 45 bp homology to yeast genome and 20 bp homology to plasmid. The primer size can be pointed by customers by modifying the config file. Then the primer section that was homologous to yeast genome was aligned to the source genome by blastn and the hit counts were saved.  
 
-![pipeline of short primer strategy](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/short_primer_pipe.png)
+* pipeline of short primer strategy 
 
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/short_primer_pipe.png" width="30%" height="30%">
 
 
 ## Schematic of short and long primer strategy
 **Short primer strategy**  
-![Knockout](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/knockout.png)
+* Knockout    
 
-![C' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ctag.png)
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/knockout.png" width="50%" height="50%">
 
-![N' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ntag.png)
+* C' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ctag.png" width="50%" height="50%">
+
+* N' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ntag.png" width="50%" height="50%">
 
 
 **Long primer stragety**  
-![Knockout](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortKnockout.png)
+* Knockout  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortKnockout.png" width="50%" height="50%">
 
-![C' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortCtag.png)
+* C' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortCtag.png" width="50%" height="50%">
 
-![N' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortNtag.png)
+* N' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/shortNtag.png" width="50%" height="50%">
 
 **Verification primers**  
-![Knockout](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/knockout_v.png)
 
-![C' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ctag_v.png)
+* Knockout  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/knockout_v.png" width="50%" height="50%">
 
-![N' tagging](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ntag_v.png)
+* C' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ctag_v.png" width="50%" height="50%">
+
+* N' tagging  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/Ntag_v.png" width="50%" height="50%">
 
 
 
@@ -49,11 +61,14 @@ For long primer strategy GetPrimer also used WindowMasker to mask repeat regions
 ## Rating criteria
 For short primer strategy the candidate gene targeting primers were graded based on a serial of criteria. When ‘--blastn’ option is used in silico PCR amplification will be run and the number of probable products will be as one of the criteria to grade the primer sets. Here, a targeting primer set is composed of primer G1, G3, G4 and G2. A verification primer set is composed of V1, V3 or V4, V2 for knockout and V1, V2 for C’ tagging and N’ tagging.  
 
-![in silico PCR](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/in_silico_pcr.png)
+* in silico PCR  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/in_silico_pcr.png" width="50%" height="50%">
 
-![rating criteria for gene targeting primers](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/t_rate_blast.png)
+* rating criteria for gene targeting primers  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/t_rate_blast.png" width="50%" height="50%">
 
-![rating criteria for verification primers](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/v_rate_blast.png)
+* rating criteria for verification primers  
+<img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/v_rate_blast.png" width="50%" height="50%">
 
 # Options
 ```
