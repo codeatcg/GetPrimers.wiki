@@ -3,6 +3,7 @@
 Linux 64-bit operation system, GCC, g++ compiler, gzip and perl (>=5.8) environment are pre-required. Run the following commands to install GetPrimers and third-party softwares,
 ```
 git clone https://github.com/codeatcg/GetPrimers.git
+cd GetPrimers
 sh install.sh
 ```
 **Third-party softwares**
