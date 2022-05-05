@@ -23,6 +23,64 @@ GetPrimers web application (https://www.evomicslab.org/app/getprimers/) was buil
    
 </div>
 
+# Example
+
+* Choose the assembly  
+<div align=center>
+
+![Home page of web site](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_genome.png) 
+
+</div>
+
+* Check the GFF style  
+<div align=center>
+
+![Check the GFF style](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_gff.png)
+
+</div>
+
+* Choose the plasmid  
+<div align=center>
+
+![Choose the plasmid](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_plasmid.png)
+
+</div>
+  
+* Fill in the gene list  
+<div align=center>
+
+![Fill in the gene list](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/fill_gene.png)
+
+</div>
+
+* Choose the strategy  
+<div align=center>
+
+![Choose the strategy](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_strategy.png)
+
+</div>
+
+* Choose the primer type  
+<div align=center>
+
+![Choose the primer type](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_type.png)
+
+</div>
+
+* Modify parameters  
+<div align=center>
+
+![Modify parameters](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/modify_par.png)
+
+</div>
+
+* Submit and save the results  
+<div align=center>
+
+![Submit and save the results](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/submit_res.png)
+
+</div>
+
 
 # Notes
 
