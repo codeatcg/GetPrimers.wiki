@@ -135,12 +135,12 @@ When genome file and GFF file downloaded from Ensembl are used Gene Names and An
 ### Gene Location
 The format is (Chromosome name):(Coordinate). Coordinate can be any position in a gene. For example: 
 * NCBI  
-  NC_001133.9:7236
-  NC_001133.9:13364
+  NC_001133.9:7236  
+  NC_001133.9:13364  
 
 * Ensembl  
-  I:7236
-  I:13364
+  I:7236  
+  I:13364  
 
 ## Output
 
