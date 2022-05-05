@@ -60,7 +60,7 @@ For long primer strategy GetPrimer also used WindowMasker to mask repeat regions
 
 
 ## Rating criteria
-For short primer strategy the candidate gene targeting primers were graded based on a serial of criteria. When ‘--blastn’ option is used in silico PCR amplification will be run and the number of probable products will be as one of the criteria to grade the primer sets. Here, a targeting primer set is composed of primer G1, G3, G4 and G2. A verification primer set is composed of V1, V3 or V4, V2 for knockout and V1, V2 for C’ tagging and N’ tagging.  
+For short primer strategy the candidate gene targeting primers were graded based on a serial of criteria. When ‘--blastn’ option is set in silico PCR amplification will be run and the number of probable products will be as one of the criteria to grade the primer sets. Here, a targeting primer set is composed of primer G1, G3, G4 and G2. A verification primer set is composed of V1, V3 or V4, V2 for knockout and V1, V2 for C’ tagging and N’ tagging.  
 
 * in silico PCR  
 <img src="https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/in_silico_pcr.png" width="50%" height="50%">
@@ -144,7 +144,7 @@ The format is (Chromosome name):(Coordinate). Coordinate can be any position in 
 
 ## Output
 
-In the output directory four sub-directories will be created automatically. Intermediate files are saved in directory 'primer_blast',‘primer_para’and‘primer_raw'. The final results are saved in directory 'primer_result'.
+Four sub-directories will be created automatically in the output directory. Intermediate files are saved in directory 'primer_blast',‘primer_para’and‘primer_raw'. The final results are saved in directory 'primer_result'.
 
 
 # Example
@@ -157,7 +157,7 @@ wget -c http://ftp.ensemblgenomes.org/pub/fungi/release-53/gff3/saccharomyces_ce
 
 ## Run the program
 
-Getprimers can design gene targeting primers automatically for all genes in the genome or a list of genes or one gene. Gene name and gene location are both supported. Please use the absolute file paths running the tests. By default the value of option '--mode' is 'short'. If you want to use long primer strategy please add option '--mode long' in the following command line.
+Getprimers can design gene targeting primers automatically for all genes in the genome or a list of genes or one gene. Gene name and gene location are both supported. Please use the absolute file paths running the tests. The default value of option '--mode' is 'short'. If you want to use long primer strategy please add option '--mode long' in the following command line.
 
 #### Design primers for all genes in the genome
 **knockout**
@@ -167,13 +167,13 @@ perl mainFun.pl --genome Saccharomyces_cerevisiae.R64-1-1.dna_sm.toplevel.fa.gz 
 **C’ tagging**
 
 ```
-perl mainFun.pl --genome Saccharomyces_cerevisiae.R64-1-1.dna_sm.toplevel.fa.gz --gff Saccharomyces_cerevisiae.R64-1-1.53.gff3.gz --marker pFA6_ctag.fa --outDir all_ctag --mask --all --thread 10 --ctag --nump 10 --blast --force --refine –thermo
+perl mainFun.pl --genome Saccharomyces_cerevisiae.R64-1-1.dna_sm.toplevel.fa.gz --gff Saccharomyces_cerevisiae.R64-1-1.53.gff3.gz --marker pFA6_ctag.fa --outDir all_ctag --mask --all --thread 10 --ctag --nump 10 --blast --force --refine --thermo
 ```
 
 **N’ tagging**
 
 ```
-perl mainFun.pl --genome Saccharomyces_cerevisiae.R64-1-1.dna_sm.toplevel.fa.gz --gff Saccharomyces_cerevisiae.R64-1-1.53.gff3.gz --marker pFA6_GFP_ntag.fa --outDir all_ntag --mask --all --thread 10 --ntag --nump 10 --blast --force --refine –thermo
+perl mainFun.pl --genome Saccharomyces_cerevisiae.R64-1-1.dna_sm.toplevel.fa.gz --gff Saccharomyces_cerevisiae.R64-1-1.53.gff3.gz --marker pFA6_GFP_ntag.fa --outDir all_ntag --mask --all --thread 10 --ntag --nump 10 --blast --force --refine --thermo
 ```
 
 #### Design primers for a list of genes
