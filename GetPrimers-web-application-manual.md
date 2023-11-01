@@ -1,5 +1,5 @@
 # Introduction
-GetPrimers web application (https://www.evomicslab.org/app/getprimers/) was built with Django and bootstrap. The application shipped with a pre-built database for several strains. For strains 972h, OY26, yFS275, yFS286 and S288C genome and GFF files were downloaded from NCBI and Ensemble. Primers were designed separately for the two types of data by GetPrimers command line program. For strains DBVPG6044, DBVPG6765, SK1, Y12, YPS128, CBS432 and YPS138 genome and GFF files were from the recent assemblies and annotations, which were the update versions of Yeast Population Reference Panel (https://yjx1217.github.io/Yeast_PacBio_2016/data/). Both short primer strategy and long primer strategy were used. By default parameters and pre-built database, the web application is fast, but if the default parameters are changed the pre-built database will be neglected and primers will be redesigned and it may take several minutes if too many genes are submitted simultaneously. If you have many genes for which primers need to be redesigned and you have a computing server it’s better to run the command line program, parallelly.
+A web interface of GetPrimers is available at https://www.evomicslab.org/app/getprimers/. Through a browser users can query or de novo design gene targeting primers for a pre-shipped strain. Users can also upload customized genome, annotation and gene targeting cassette files to design gene targeting primers. But if the genome size is too large it may take a long time to get the results. It’s recommended to design primers for a strain with >20M genome size by installing and running GetPrimers locally. 
 
 * Pre-built database  
 
@@ -7,12 +7,20 @@ GetPrimers web application (https://www.evomicslab.org/app/getprimers/) was buil
 
 |            species             |                    strain                     |
 | ------------------------------ | --------------------------------------------- |
-| Schizosaccharomyces_pombe      | 972h                                          |
-| Schizosaccharomyces_cryophilus | OY26                                          |
-| Schizosaccharomyces_japonicus  | yFS275                                        |
-| Schizosaccharomyces_octosporus | yFS286                                        |
-| Saccharomyces_cerevisiae       | S288C, DBVPG6044, DBVPG6765, SK1, Y12, YPS128 |
-| Saccharomyces_paradoxus        | CBS432, YPS138                                |
+| Schizosaccharomyces pombe      | 972h                                          |
+| Schizosaccharomyces cryophilus | OY26                                          |
+| Schizosaccharomyces japonicus  | yFS275                                        |
+| Schizosaccharomyces octosporus | yFS286                                        |
+| Saccharomyces cerevisiae       | S288C, DBVPG6044, DBVPG6765, SK1, Y12, YPS128, UWOPS03-461.4 |
+| Schizosaccharomyces cryophilus | OY26                                          |
+| Schizosaccharomyces japonicus  | yFS275                                        |
+| Schizosaccharomyces octosporus | yFS286                                        |
+| Schizosaccharomyces osmophilus | CBS15793T                                     |
+| Neurospora crassa              | OR74A                                         |
+| Fusarium oxysporum f.sp.lycopersici|  4287                                     |
+| Verticillium dahliae           | VdLs.17                                       |
+| Sporisorium scitamineum        | SSC39B                                        |
+| Pyricularia oryzae             | 70-15                                         |
 
 </div>
 
@@ -29,13 +37,6 @@ GetPrimers web application (https://www.evomicslab.org/app/getprimers/) was buil
 <div align=center>
 
 ![Home page of web site](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_genome.png) 
-
-</div>
-
-* Check the GFF style  
-<div align=center>
-
-![Check the GFF style](https://github.com/codeatcg/GetPrimers/blob/main/doc/figure/select_gff.png)
 
 </div>
 
@@ -84,13 +85,9 @@ GetPrimers web application (https://www.evomicslab.org/app/getprimers/) was buil
 
 # Notes
 
-**Annotation GFF style**
+**Upload assembly and GFF**
 
-For stains 972h, OY26, yFS275, yFS286 and S288C NCBI and Ensembl are optional. For strains DBVPG6044, DBVPG6765, SK1, Y12, YPS128, CBS432 and YPS138 this option is invalid and can be neglected.
-
-**Upload assembly and Upload GFF**
-
-If you want to design gene targeting primers using your own assembly and annotation these two files are needed to be uploaded simultaneously.
+If you want to design gene targeting primers by using customized assembly or annotation both of these two files should be uploaded. In regard to annotation file that downloaded from NCBI or Ensembl in the GFF format is preferred and that from other source may cause unpredictable error. Users should transform the annotation file to NCBI or Ensembl style if needed. 
 
 
 **Choose a pre-built plasmid cassette and Primer type**
