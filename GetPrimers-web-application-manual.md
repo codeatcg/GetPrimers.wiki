@@ -1,5 +1,5 @@
 # Introduction
-A web interface of GetPrimers is available at https://www.evomicslab.org/app/getprimers/. Through a browser users can query or de novo design gene targeting primers for a pre-shipped strain. Users can also upload customized genome, annotation and gene targeting cassette files to design gene targeting primers. But if the genome size is too large it may take a long time to get the results. It’s recommended to design primers for a strain with >20M genome size by installing and running GetPrimers locally. 
+GetPrimers's web interface can be accessed via https://www.evomicslab.org/app/getprimers/. Through a browser users can query or de novo design gene targeting primers for a pre-shipped strain. Users can also upload customized genome, annotation and gene targeting cassette files to design gene targeting primers. But if the genome size is too large it may take a long time to get the results. It’s recommended to design primers for a strain with >20M genome size by installing and running GetPrimers locally. 
 
 * Pre-built database  
 
@@ -87,7 +87,7 @@ A web interface of GetPrimers is available at https://www.evomicslab.org/app/get
 
 **Upload assembly and GFF**
 
-If you want to design gene targeting primers by using customized assembly or annotation both of these two files should be uploaded. In regard to annotation file that downloaded from NCBI or Ensembl in the GFF format is preferred and that from other source may cause unpredictable error. Users should transform the annotation file to NCBI or Ensembl style if needed. 
+If users want to design gene targeting primers by using customized assembly or annotation both of these two files should be uploaded. In regard to annotation file that downloaded from NCBI or Ensembl in the GFF format is preferred and that from other source may cause unpredictable error. Users should transform the annotation file to NCBI or Ensembl style if needed. 
 
 
 **Choose a pre-built plasmid cassette and Primer type**
@@ -116,11 +116,21 @@ Can be a single gene or a gene list. Gene name, gene ID and Dbxref ID are all su
 
 **Primer location**
 
-Commonly, section of G3, G4, P1 and P2 that are homologous to plasmid is not needed to be redesigned. The length of the section can be assigned. By default, this value is 20. If you want to redesign this section by melt temperature, bases composition and other criteria to design primers please select the check box ‘redesign primer common sequence, which is homologous to insertion cassette’ in ‘Other options’. By this option V5 and V6 are also redesigned.
+Commonly, parts of G3, G4, P1 and P2 that are homologous to plasmid are not needed to be redesigned. The length of the part can be assigned. By default, this value is 20. If users want to redesign this part by melt temperature, bases composition and other criteria please select the check box ‘redesign primer common sequence, which is homologous to insertion cassette’ in ‘Other options’. By this option V5 and V6 are also redesigned.
 
 **Verification primers**
 
-By default, verification primers V5 and V6 are complementary to section of G3, G4, P1 and P2 that are homologous to plasmid.
+By default, verification primers V5 and V6 are complementary to parts of G3, G4, P1 and P2 that are homologous to plasmid.
+
+**Repeat masking**
+
+The function of 'repeat masking' is to keep the 3' end of primers away from the template region enriched of repeat sequence. 
+The 'repeat masking' option under 'Other options' is turned on by default.
+
+**Blast**
+
+Electronical PCR is implemented based on 'blast'. By default, the 'blast' option under 'Other options' is turned on.
+
 
 **Schematic and output information**  
 
